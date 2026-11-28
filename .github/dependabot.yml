@@ -1,0 +1,28 @@
+version: 2
+updates:
+  - package-ecosystem: "composer"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    # Without this, only the packages named in composer.json are updated. Much of
+    # what the server runs on (Symfony, react/socket) is an indirect dependency.
+    allow:
+      - dependency-type: "all"
+    # One PR a week for minor and patch updates. A major update gets its own PR,
+    # so one that needs code changes does not hold back the rest. Ratchet is 0.x,
+    # where a "minor" can break, so it stays out of the group.
+    groups:
+      composer:
+        patterns: ["*"]
+        exclude-patterns: ["cboden/ratchet", "ratchet/rfc6455"]
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      github-actions:
+        patterns: ["*"]
