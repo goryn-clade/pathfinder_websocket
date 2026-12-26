@@ -439,37 +439,37 @@ parameters:
 			path: app/Socket/TcpSocket.php
 
 		-
-			message: '#^Binary operation "\." between ''tcp\://'' and int\|list\<mixed\>\|string results in an error\.$#'
+			message: '#^Binary operation "\." between ''tcp\://'' and int\|list\<mixed\>\|string\|false results in an error\.$#'
 			identifier: binaryOp.invalid
 			count: 1
 			path: cmd.php
 
 		-
-			message: '#^Binary operation "\." between non\-falsy\-string and int\|list\<mixed\>\|string results in an error\.$#'
+			message: '#^Binary operation "\." between non\-falsy\-string and int\|list\<mixed\>\|string\|false results in an error\.$#'
 			identifier: binaryOp.invalid
 			count: 1
 			path: cmd.php
 
 		-
-			message: '#^Parameter \#1 \$debug of closure expects int, int\|list\<mixed\>\|string given\.$#'
+			message: '#^Parameter \#1 \$debug of closure expects int, int\|list\<mixed\>\|string\|false given\.$#'
 			identifier: argument.type
 			count: 1
 			path: cmd.php
 
 		-
-			message: '#^Parameter \#2 \$wsListenPort of class Exodus4D\\Socket\\WebSockets constructor expects int, int\|list\<mixed\>\|string given\.$#'
+			message: '#^Parameter \#2 \$wsListenPort of class Exodus4D\\Socket\\WebSockets constructor expects int, int\|list\<mixed\>\|string\|false given\.$#'
 			identifier: argument.type
 			count: 1
 			path: cmd.php
 
 		-
-			message: '#^Parameter \#3 \$wsListenHost of class Exodus4D\\Socket\\WebSockets constructor expects string, int\|list\<mixed\>\|string given\.$#'
+			message: '#^Parameter \#3 \$wsListenHost of class Exodus4D\\Socket\\WebSockets constructor expects string, int\|list\<mixed\>\|string\|false given\.$#'
 			identifier: argument.type
 			count: 1
 			path: cmd.php
 
 		-
-			message: '#^Parameter \#4 \$debug of class Exodus4D\\Socket\\WebSockets constructor expects int, int\|list\<mixed\>\|string given\.$#'
+			message: '#^Parameter \#4 \$debug of class Exodus4D\\Socket\\WebSockets constructor expects int, int\|list\<mixed\>\|string\|false given\.$#'
 			identifier: argument.type
 			count: 1
 			path: cmd.php
