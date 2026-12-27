@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "65a709d1c0367b40462e8c96a562567d",
+    "content-hash": "68d12dab1994863942e56574226b148b",
     "packages": [
         {
             "name": "cboden/ratchet",
@@ -1600,7 +1600,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-08T21:09:11+00:00"
+            "time": "2026-10-08T21:09:11+00:00",
+            "published-time": "2026-10-08T21:09:23+00:00"
         },
         {
             "name": "phpstan/phpstan-deprecation-rules",
@@ -1717,7 +1718,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php-64bit": ">=8.2",
+        "php-64bit": "8.5.*",
         "ext-json": "*"
     },
     "platform-dev": {},
