@@ -15,7 +15,7 @@
     }
   },
   "require": {
-    "php-64bit": ">=8.2",
+    "php-64bit": "8.5.*",
     "ext-json": "*",
     "cboden/ratchet": "^0.4.4",
     "react/promise": "^3.2",
